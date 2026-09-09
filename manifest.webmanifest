@@ -1,0 +1,12 @@
+{
+  "name": "نظام تتبع حافلات المدرسة",
+  "short_name": "تتبع الحافلات",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f8",
+  "theme_color": "#0f766e",
+  "lang": "ar",
+  "dir": "rtl",
+  "description": "تتبع السائقين وتسجيل الحضور والانصراف وإدارة الرحلات المدرسية"
+}
